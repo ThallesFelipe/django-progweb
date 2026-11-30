@@ -12,6 +12,8 @@ class Categoria(models.Model):
 
 
 class Tag(models.Model):
+    objects = models.Manager()
+
     nome = models.SlugField(max_length=30, unique=True)
 
     class Meta:

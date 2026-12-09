@@ -1,4 +1,4 @@
-# 5ª entrega de Django - Prog. WEB (30/11/2026)
+# 6ª entrega de Django - Prog. WEB (09/12/2026)
 
 - Nome: Thalles Felipe Rodrigues de Almeida Santos
 - Curso: Ciência da Computação
@@ -6,24 +6,17 @@
 
 # Sistema em execução:
 
-# Sistema Django
-
-## Informações
-
-- **Nome:** Matheus Rodrigues Pereira de Souza - 24.1.4010
-- **Curso:** Ciência da Computação
-- **Disciplina:** Programação Web - BCC-481
-
-## Sistema em execução
-
 **Página Inicial**
-![](pagina_inicial.png)
+![](1.png)
 
-**Página Adicionar Mensagem**
-![](publicar_mensagem.png)
+**Página Editar Mensagem**
+![](2.png)
 
-**Página Inicial com confirmação da nova mensagem**
-![](notificacao.png)
+**Página Inicial com Confirmação de Mensagem Editada**
+![](3.png)
 
-**Página Adicionar Mensagem com erro de mensagem sem título**
-![](mensagem_erro.png)
+**Página Remover Mensagem**
+![](4.png)
+
+**Página Inicial com confirmação de mensagem removida**
+![](5.png)
